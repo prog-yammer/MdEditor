@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MDown</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="create_file">Создать файл</string>
+    <string name="open_file">Открыть файл</string>
+    <string name="download_file">Скачать файл</string>
+    <string name="cancel">Отмена</string>
+    <string name="edit">Изменить</string>
+    <string name="preview">Превью</string>
+    <string name="save">Сохранить</string>
+    <string name="save_error">Ошибка сохранения</string>
+    <string name="read_error">Ошибка чтения файла</string>
+    <string name="enter_link">Введите ссылку</string>
+    <string name="OK">Ок</string>
+</resources>
